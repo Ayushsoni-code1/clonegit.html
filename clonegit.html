@@ -1,177 +1,179 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Netflix Clone</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix Clone</title>
 
-  <style>
-    *{
-      margin:0;
-      padding:0;
-      box-sizing:border-box;
-      font-family: Arial, sans-serif;
-    }
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: fantasy;
+        }
 
-    body{
-      background-color:#000;
-      color:white;
-    }
+        body {
+            background-color: #ee9fee;
+            color: white;
+        }
 
-    /* Header */
-    .header{
-      width:100%;
-      height:100vh;
-      background:
-      linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
-      url('https://images.unsplash.com/photo-1524985069026-dd778a71c7b');
-      background-size:cover;
-      background-position:center;
-      padding:20px 8%;
-    }
+        /* Header */
+        .header {
+            width: 100%;
+            height: 100vh;
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                url('https://images.unsplash.com/photo-1524985069026-dd778a71c7b');
+            background-size: cover;
+            background-position: center;
+            padding: 20px 8%;
+        }
 
-    nav{
-      display:flex;
-      justify-content:space-between;
-      align-items:center;
-    }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
 
-    .logo{
-      color:red;
-      font-size:40px;
-      font-weight:bold;
-    }
+        .logo {
+            color: rgb(138, 191, 229);
+            font-size: 40px;
+            font-weight: bold;
+        }
 
-    .sign-btn{
-      background:red;
-      color:white;
-      border:none;
-      padding:10px 20px;
-      border-radius:5px;
-      cursor:pointer;
-    }
+        .sign-btn {
+            background: red;
+            color: white;
+            border: none;
+            padding: 1px 22px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
 
-    /* Hero Section */
-    .hero{
-      text-align:center;
-      margin-top:180px;
-    }
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            margin-top: 180px;
+        }
 
-    .hero h1{
-      font-size:55px;
-      margin-bottom:20px;
-    }
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 20px;
+        }
 
-    .hero h3{
-      margin-bottom:20px;
-      font-weight:400;
-    }
+        .hero h3 {
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
 
-    .hero p{
-      margin-bottom:20px;
-    }
+        .hero p {
+            margin-bottom: 20px;
+        }
 
-    .email-box{
-      display:flex;
-      justify-content:center;
-      gap:10px;
-      flex-wrap:wrap;
-    }
+        .email-box {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
 
-    .email-box input{
-      padding:15px;
-      width:300px;
-      border:none;
-      outline:none;
-    }
+        .email-box input {
+            padding: 15px;
+            width: 300px;
+            border: none;
+            outline: none;
+        }
 
-    .email-box button{
-      background:red;
-      color:white;
-      border:none;
-      padding:15px 25px;
-      font-size:16px;
-      cursor:pointer;
-    }
+        .email-box button {
+            background: red;
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            font-size: 16px;
+            cursor: pointer;
+        }
 
-    /* Movies Section */
-    .movies{
-      padding:50px 8%;
-    }
+        /* Movies Section */
+        .movies {
+            padding: 50px 8%;
+        }
 
-    .movies h2{
-      margin-bottom:20px;
-    }
+        .movies h2 {
+            margin-bottom: 20px;
+        }
 
-    .movie-row{
-      display:flex;
-      gap:15px;
-      overflow-x:auto;
-    }
+        .movie-row {
+            display: flex;
+            gap: 15px;
+            overflow-x: auto;
+        }
 
-    .movie-row img{
-      width:220px;
-      border-radius:8px;
-      transition:0.3s;
-      cursor:pointer;
-    }
+        .movie-row img {
+            width: 220px;
+            border-radius: 8px;
+            transition: 0.3s;
+            cursor: pointer;
+        }
 
-    .movie-row img:hover{
-      transform:scale(1.08);
-    }
+        .movie-row img:hover {
+            transform: scale(1.08);
+        }
 
-    /* Footer */
-    footer{
-      text-align:center;
-      padding:20px;
-      background:#111;
-      margin-top:40px;
-      color:#777;
-    }
-  </style>
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111;
+            margin-top: 40px;
+            color: #777;
+        }
+    </style>
 </head>
 
 <body>
 
-  <!-- Header -->
-  <div class="header">
+    <!-- Header -->
+    <div class="header">
 
-    <nav>
-      <div class="logo">NETFLIX</div>
-      <button class="sign-btn">Sign In</button>
-    </nav>
+        <nav>
+            <div class="logo">NETFLIX</div>
+            <button class="sign-btn">Sign In</button>
+        </nav>
 
-    <!-- Hero -->
-    <div class="hero">
-      <h1>Unlimited movies, TV shows and more</h1>
-      <h3>Watch anywhere. Cancel anytime.</h3>
-      <p>Ready to watch? Enter your email to create or restart membership.</p>
+        <!-- Hero -->
+        <div class="hero">
+            <h1>Unlimited movies, TV shows and more</h1>
+            <h3>Watch anywhere. Cancel anytime.</h3>
+            <p>Ready to watch? Enter your email to create or restart membership.</p>
 
-      <div class="email-box">
-        <input type="email" placeholder="Email address">
-        <button>Get Started ></button>
-      </div>
+            <div class="email-box">
+                <input type="email" placeholder="Email address">
+                <button>Get Started ></button>
+            </div>
+        </div>
+
     </div>
 
-  </div>
+    <!-- Movies -->
+    <section class="movies">
+        <h2>Popular on Netflix</h2>
 
-  <!-- Movies -->
-  <section class="movies">
-    <h2>Popular on Netflix</h2>
+        <div class="movie-row">
+            <img src="https://picsum.photos/300/170?1">
+            <img src="https://picsum.photos/300/170?2">
+            <img src="https://picsum.photos/300/170?3">
+            <img src="https://picsum.photos/300/170?4">
+            <img src="https://picsum.photos/300/170?5">
+        </div>
+    </section>
 
-    <div class="movie-row">
-      <img src="https://picsum.photos/300/170?1">
-      <img src="https://picsum.photos/300/170?2">
-      <img src="https://picsum.photos/300/170?3">
-      <img src="https://picsum.photos/300/170?4">
-      <img src="https://picsum.photos/300/170?5">
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <p>Netflix Clone © 2026</p>
-  </footer>
+    <!-- Footer -->
+    <footer>
+        <p>Netflix Clone © 2026</p>
+    </footer>
 
 </body>
+
 </html>
